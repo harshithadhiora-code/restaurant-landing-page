@@ -1,0 +1,32 @@
+.app-download {
+  padding: 80px 60px;
+  background: #fff3e0;
+  text-align: center;
+  color: black;
+}
+
+.app-download h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.app-download p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.store-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.store-buttons img {
+  width: 160px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.store-buttons img:hover {
+  transform: scale(1.08);
+}

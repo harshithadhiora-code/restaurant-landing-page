@@ -1,0 +1,60 @@
+.menu {
+  padding: 60px 20px;
+  background: lightcyan;
+  text-align: center;
+}
+
+.menu h2 {
+  font-size: 36px;
+  margin-bottom: 40px;
+  font-weight: 700;
+}
+
+.menu-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.menu-box {
+  background: #ffffff;
+  padding: 30px 20px;
+  border-radius: 20px;
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.menu-box:hover {
+  background: #ffefd5;
+  transform: translateY(-10px);
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.12);
+}
+
+.menu-icon {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border-radius: 12px;
+}
+
+.menu-box h3 {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+/* ⭐ Rating */
+.rating {
+  font-size: 10px;
+  color: #ffb703;
+  margin-bottom: 8px;
+}
+
+.menu-box p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.5;
+}

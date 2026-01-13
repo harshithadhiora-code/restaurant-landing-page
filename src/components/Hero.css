@@ -1,0 +1,53 @@
+.hero {
+  display: flex;
+  height: 90vh;
+  background-color: #f2f2f2;
+}
+
+/* LEFT SIDE */
+.hero-left {
+  flex: 1;
+  padding: 80px;
+}
+
+.hero-left h1 {
+  font-size: 90px;
+}
+
+.hero-left span {
+  color: #ff9800;
+}
+
+/* ORDER BUTTON */
+.order-btn {
+  margin-top: 20px;
+  padding: 12px 28px;
+  background-color: #ff9800;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.order-btn:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.3);
+}
+
+/* RIGHT SIDE (yellow part) */
+.hero-right {
+  flex: 1;
+  background-color: #ffc107;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  clip-path: polygon(15% 0, 100% 0, 100% 100%, 0% 100%);
+}
+
+.hero-right img {
+  width: 70%;
+  border-radius: 20px;
+}
